@@ -11,13 +11,13 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Software Engineer at Cadex Smart Tech**, working across the full stack with a strong focus on the **JavaScript/TypeScript ecosystem**.
+I'm a **Software Engineer at Cadex Smart Tech**, currently working on full-stack applications across the **JavaScript/TypeScript ecosystem**.
 
-I have been building software since **2024** and currently work professionally with **TypeScript, Node.js, React, NestJS, Fastify and PostgreSQL**, developing web applications, APIs and database-driven systems.
+My day-to-day work involves building and maintaining **backend services, REST APIs, frontend interfaces and database-driven features** using technologies such as **Node.js, NextJS, Fastify, React, TypeScript and PostgreSQL**.
 
-I also have experience with **React Native** and additional knowledge of **Next.js, Kotlin and Java**.
+I work across different layers of the application, from **business logic and API development to database integration and user-facing features**, always aiming for maintainable, well-structured and reliable solutions.
 
-I'm fluent in **English** and open to **remote Full Stack JavaScript/TypeScript opportunities in Brazil and internationally**.
+I've been studying and building software since **2024** and also have experience with **React Native, Next.js, SQL, Kotlin and Java**. I'm fluent in **English**.
 
 ---
 
