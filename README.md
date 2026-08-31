@@ -90,7 +90,7 @@ Full-stack restaurant ordering system connecting **backend, web and mobile appli
 ## 📊 Stats
 
 <img
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=henriqueborgesdev&layout=compact&theme=dark&hide_border=false&langs_count=6"
+  src="./profile/top-langs.svg"
   width="320"
   alt="Most used languages"
 />
